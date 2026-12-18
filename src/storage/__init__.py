@@ -1,0 +1,1 @@
+"""SQLite spatial persistence layer."""
