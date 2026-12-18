@@ -1,0 +1,16 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    command: uvicorn src.api.main:app --host 0.0.0.0 --port 8000
+    environment:
+      - WSA_ADMIN_TOKEN=${WSA_ADMIN_TOKEN:-wsa-admin-dev-token}
+
+  dashboard:
+    build: .
+    ports:
+      - "8501:8501"
+    command: streamlit run app/dashboard.py --server.address=0.0.0.0 --server.port=8501
+    depends_on:
+      - api
