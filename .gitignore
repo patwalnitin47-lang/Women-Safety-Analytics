@@ -19,6 +19,8 @@ data/processed/*.sqlite
 data/processed/*.parquet
 data/processed/*.csv
 data/processed/*.geojson
+data/processed/*.html
+data/processed/*.json
 models/*.joblib
 models/*.pkl
 
