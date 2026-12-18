@@ -1,0 +1,8 @@
+city,year,crime_type,annual_share,avg_severity,notes
+New Delhi,2024,harassment,0.28,2.5,Calibrated share for public-space harassment and eve-teasing complaints
+New Delhi,2024,stalking,0.16,3.0,Stalking near transit corridors and educational hubs
+New Delhi,2024,snatching_robbery,0.22,2.2,Street snatching and robbery during evening/night commute
+New Delhi,2024,assault,0.09,4.0,Physical assault cases requiring urgent intervention
+New Delhi,2024,domestic_public_dispute,0.10,2.0,Public-disturbance and domestic spillover reports
+New Delhi,2024,unsafe_transport_incident,0.10,2.8,Last-mile auto/bus/cab safety reports
+New Delhi,2024,poor_lighting_hazard,0.05,1.2,Civic dark-spot and broken-streetlight audit reports

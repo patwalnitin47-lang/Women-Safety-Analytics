@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Data & runtime artifacts (keep sample/ committed; raw/processed generated locally)
+data/raw/*.csv
+data/raw/*.json
+data/raw/*.geojson
+data/processed/*.db
+data/processed/*.sqlite
+data/processed/*.parquet
+data/processed/*.csv
+data/processed/*.geojson
+models/*.joblib
+models/*.pkl
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+.env
